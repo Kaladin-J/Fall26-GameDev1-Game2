@@ -1,0 +1,105 @@
+# Blender 5.3.0 MTL File: 'Textured Tower.blend'
+# www.blender.org
+
+newmtl Outer_Rings
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Paving Stones 87/Tiles087_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Paving Stones 87/Tiles087_4K-JPG_Roughness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Paving Stones 87/Tiles087_4K-JPG_NormalGL.jpg
+
+newmtl Roof
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Wood Siding 8/WoodSiding008_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Wood Siding 8/WoodSiding008_4K-JPG_Roughness.jpg
+map_refl C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Wood Siding 8/WoodSiding008_4K-JPG_Metalness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Wood Siding 8/WoodSiding008_4K-JPG_NormalGL.jpg
+
+newmtl Roof_Topper
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 58A/Metal058A_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 58A/Metal058A_4K-JPG_Roughness.jpg
+map_refl C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 58A/Metal058A_4K-JPG_Metalness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 58A/Metal058A_4K-JPG_NormalGL.jpg
+
+newmtl Spawn_Inner_Ceiling
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Tiles 131/Tiles131_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Tiles 131/Tiles131_4K-JPG_Roughness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Tiles 131/Tiles131_4K-JPG_NormalGL.jpg
+
+newmtl Spawn_Inner_Floor
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Tiles 140/Tiles140_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Tiles 140/Tiles140_4K-JPG_Roughness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Tiles 140/Tiles140_4K-JPG_NormalGL.jpg
+
+newmtl Spawn_Inner_Wall
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Wood Siding 7/WoodSiding007_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Wood Siding 7/WoodSiding007_4K-JPG_Roughness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Wood Siding 7/WoodSiding007_4K-JPG_NormalGL.jpg
+
+newmtl Spawn_Outer_Wall
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Bricks 75B/Bricks075B_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Bricks 75B/Bricks075B_4K-JPG_Roughness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Stones/Bricks 75B/Bricks075B_4K-JPG_NormalGL.jpg
+
+newmtl Turret_Wall
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Planks 23C/Planks023C_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Planks 23C/Planks023C_4K-JPG_Roughness.jpg
+map_refl C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Planks 23C/Planks023C_4K-JPG_Metalness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Planks 23C/Planks023C_4K-JPG_NormalGL.jpg
+
+newmtl Under_Roof
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Planks 23B/Planks023B_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Planks 23B/Planks023B_4K-JPG_Roughness.jpg
+map_refl C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Planks 23B/Planks023B_4K-JPG_Metalness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Planks 23B/Planks023B_4K-JPG_NormalGL.jpg
