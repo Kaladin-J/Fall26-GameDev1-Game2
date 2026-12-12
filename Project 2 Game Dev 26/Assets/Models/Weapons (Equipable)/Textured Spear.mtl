@@ -1,0 +1,37 @@
+# Blender 5.3.0 MTL File: 'Textured Spear.blend'
+# www.blender.org
+
+newmtl Haft
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Wood 51/Wood051_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Wood 51/Wood051_4K-JPG_Roughness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Woods/Wood 51/Wood051_4K-JPG_NormalGL.jpg
+
+newmtl Pommel_Ring
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 60B/Metal060B_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 60B/Metal060B_4K-JPG_Roughness.jpg
+map_refl C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 60B/Metal060B_4K-JPG_Metalness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 60B/Metal060B_4K-JPG_NormalGL.jpg
+
+newmtl Spearhead
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 60B/Metal060B_4K-JPG_Color.jpg
+map_Ns C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 60B/Metal060B_4K-JPG_Roughness.jpg
+map_refl C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 60B/Metal060B_4K-JPG_Metalness.jpg
+map_Bump -bm 1.000000 C:/Users/owena/Desktop/Fall26-GameDev1-Game2/Blender/Textures/Metals/Metal 60B/Metal060B_4K-JPG_NormalGL.jpg
